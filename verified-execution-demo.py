@@ -32,7 +32,7 @@ from typing import Any
 ZERO = Decimal("0")
 CENTS = Decimal("0.01")
 HUNDRED = Decimal("100")
-AGENT_ID = 31548  # ERC-8004 agent token on Base
+AGENT_ID = 25904  # ERC-8004 agent token on Base
 WORKFLOW_ID = "pl-variance-analysis"
 WORKFLOW_VERSION = "1.0.0"
 
